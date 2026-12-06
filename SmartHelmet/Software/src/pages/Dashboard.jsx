@@ -11,6 +11,7 @@ import AlertsCard from '../components/AlertsCard';
 import LiveDebugPanel from '../components/LiveDebugPanel';
 import ActiveAlarmBanner from '../components/ActiveAlarmBanner';
 import DemoControlsPanel from '../components/DemoControlsPanel';
+import TwinConnection from '../components/TwinConnection';
 import WorkerSelector from '../components/WorkerSelector';
 import AlertsPage from './AlertsPage';
 import TunnelMapPage from './TunnelMapPage';
@@ -656,6 +657,7 @@ export default function Dashboard() {
           zIndex: 1,
         }}
       >
+        <TwinConnection input={{ demoMode, demoReading, reading, severity: effectiveStatus, zone: currentZone, conditions: activeConditions }} />
         {renderActiveView()}
 
         {/* ── Demo Controls Panel (always accessible) ── */}
