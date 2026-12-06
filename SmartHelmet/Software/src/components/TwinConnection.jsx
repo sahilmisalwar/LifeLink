@@ -64,7 +64,7 @@ export default function TwinConnection({ input }) {
 
   return (
     <section aria-label="Windows walkthrough connection" style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 12, padding: '10px 14px', marginBottom: 14, background: '#101e2b', color: '#e7f5fb', borderRadius: 6 }}>
-      <span>{phase === 'connected' ? 'Windows viewer connected � W001' : 'Share W001's incident status with the Windows viewer'}</span>
+      <span>{phase === 'connected' ? 'Windows viewer connected - W001' : 'Share the W001 incident status with the Windows viewer'}</span>
       <button type="button" disabled={phase === 'waiting'} onClick={changeConnection} style={{ padding: '6px 10px', border: '1px solid #4a8398', borderRadius: 4 }}>
         {phase === 'connected' ? 'Disconnect viewer' : phase === 'waiting' ? 'Waiting for viewer' : 'Connect viewer'}
       </button>
