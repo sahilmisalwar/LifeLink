@@ -170,6 +170,8 @@ export default function DemoControlsPanel({
       setDemoReading({
         ...DEFAULT_READING,
         ...(liveReading || {}),
+        fall_detected: false,
+        sos_triggered: false,
         created_at: new Date().toISOString(),
       });
     }
